@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Praidone is a technology company developing useful, accessible and reliable digital products.">
+  <meta name="theme-color" content="#071521">
+  <title>Praidone | Technology for everyday life</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="Praidone home"><span class="brand-mark"></span><span>PRAIDONE</span></a>
+    <button class="menu-button" id="menuButton" aria-expanded="false" aria-controls="navLinks">Menu</button>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#products">Products</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container">
+      <div class="eyebrow">Independent technology company</div>
+      <h1>Technology that makes everyday life <span class="gradient-text">work better.</span></h1>
+      <p class="hero-copy">Praidone develops software products and digital solutions designed to make everyday tasks simpler, more accessible and more useful.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#products">Explore our products</a>
+        <a class="button button-secondary" href="#about">About Praidone</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-soft" id="about">
+    <div class="container about-layout">
+      <div>
+        <div class="eyebrow">Who we are</div>
+        <h2>Building useful digital experiences.</h2>
+      </div>
+      <div class="about-panel">
+        <p>Praidone is a technology company focused on developing innovative software products and digital solutions. Through a growing portfolio of applications, we aim to create useful, accessible and reliable technology that simplifies everyday activities and improves how people interact with digital services.</p>
+        <p>We believe good technology should be practical, thoughtfully designed and built around the needs of the people who use it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="products">
+    <div class="container">
+      <div class="section-heading">
+        <div class="eyebrow">Our products</div>
+        <h2>Software built around real needs.</h2>
+        <p>We are developing and expanding a portfolio of digital products across different areas of everyday technology.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-icon"></div>
+          <h3>Refub</h3>
+          <p>A community platform designed to help people discover, share and use referral links.</p>
+          <span class="product-status">Praidone product</span>
+        </article>
+        <article class="card">
+          <div class="card-icon"></div>
+          <h3>PN Browser</h3>
+          <p>A browsing experience being developed with a focus on useful features and a customizable homepage.</p>
+          <span class="product-status">In development</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-soft" id="contact">
+    <div class="container">
+      <div class="contact-panel">
+        <div>
+          <div class="eyebrow">Get in touch</div>
+          <h2>Connect with Praidone.</h2>
+          <p>For business enquiries, product questions or other communications, contact our team by email.</p>
+        </div>
+        <!-- Replace the email address below with your real company email before publishing. -->
+        <a class="button button-primary" href="mailto:praidone092@gmail.com">Email Praidone</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-copy">© <span id="year"></span> Praidone. All rights reserved.</div>
+    <div class="footer-links"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></div>
+  </div>
+</footer>
+<script>
+  const menuButton = document.getElementById('menuButton');
+  const navLinks = document.getElementById('navLinks');
+  menuButton.addEventListener('click', () => {
+    const isOpen = navLinks.classList.toggle('open');
+    menuButton.setAttribute('aria-expanded', String(isOpen));
+  });
+  navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    menuButton.setAttribute('aria-expanded', 'false');
+  }));
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
